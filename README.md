@@ -1,4 +1,4 @@
-I built this **Queue Simulator Program** as an academic project for my **Data Structures (CSE 207)** course at East West University.
+I built this **Queue Simulator Program** as an academic project for my **Data Structures (CSE 207)** course.
 
 The project is developed using the C programming language and demonstrates the practical implementation of fundamental data structures, including Queues, Stacks, and Linked Lists.
 
